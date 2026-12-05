@@ -1,0 +1,18 @@
+# Local tooling and credentials — nothing in this list should be committed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.apk
+*.jar
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+dist/
+build/
+.cache/

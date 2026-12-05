@@ -1,0 +1,143 @@
+/* Builder Portfolio — static GitHub Pages stylesheet */
+:root {
+  --bg: #f4efe6;
+  --bg-raised: #fffaf2;
+  --ink: #1a1814;
+  --muted: #5c574d;
+  --line: #d9d0c0;
+  --accent: #9a3d1a;
+  --accent-soft: #f0ddd3;
+  --role-a: #9a3d1a;
+  --role-b: #1d5a4c;
+  --role-c: #3b4d7a;
+  --role-d: #7a5a16;
+  --max: 46rem;
+  --sans: "Source Sans 3", "Noto Sans TC", "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", system-ui, sans-serif;
+  --serif: "Source Serif 4", "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.wrap { max-width: calc(var(--max) + 8rem); margin: 0 auto; padding: 0 1.5rem 4rem; }
+header.hero { padding: 3.2rem 0 2.2rem; border-bottom: 1px solid var(--line); }
+header.hero p.kicker {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 0.8rem;
+}
+header.hero h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1.2;
+  margin: 0 0 0.85rem;
+  max-width: 20ch;
+}
+.lede { max-width: var(--max); }
+.lede p { margin: 0.4rem 0; }
+.lede .zh { color: var(--muted); }
+
+nav.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.2rem;
+  margin-top: 1.6rem;
+  font-size: 0.92rem;
+}
+nav.toc a { color: var(--ink); }
+
+section {
+  max-width: var(--max);
+  padding: 2.4rem 0 0.4rem;
+  border-bottom: 1px solid var(--line);
+}
+section:last-of-type { border-bottom: 0; }
+section h2 {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  margin: 0 0 0.15rem;
+}
+section h2 + .zh-title {
+  margin: 0 0 1.1rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+section h3 {
+  font-size: 1.08rem;
+  margin: 1.5rem 0 0.4rem;
+}
+.pair { margin: 0.85rem 0 1.1rem; }
+.pair p { margin: 0.2rem 0; }
+.pair .zh { color: var(--muted); }
+
+ul.plain { margin: 0.4rem 0 1rem; padding-left: 1.15rem; }
+ul.plain li { margin: 0.25rem 0; }
+ul.plain .zh { color: var(--muted); display: block; font-size: 0.95em; }
+
+.cmds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.6rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.cmds li {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+}
+
+.note {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+.note .zh { color: var(--muted); display: block; margin-top: 0.25rem; }
+
+/* Workflow diagram */
+.diagram {
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem 0.6rem 0.4rem;
+  margin: 1.2rem 0 1.4rem;
+  overflow-x: auto;
+}
+.diagram svg { display: block; width: 100%; height: auto; max-width: 640px; margin: 0 auto; }
+.diagram .cap { text-align: center; font-size: 0.85rem; color: var(--muted); margin: 0.4rem 0 0.6rem; }
+
+footer {
+  max-width: var(--max);
+  margin-top: 2.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+footer a { color: inherit; }
+
+@media (max-width: 640px) {
+  header.hero { padding-top: 2rem; }
+  .cmds li { font-size: 0.75rem; }
+}

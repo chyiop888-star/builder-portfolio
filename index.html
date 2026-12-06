@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Builder Portfolio — multi-agent Grok Bot workflows</title>
-  <meta name="description" content="Portfolio of multi-agent Grok Bot workflows, a Telegram Deal Check bridge, and Feiyang group-bot rule design.">
+  <meta name="description" content="Portfolio of multi-agent Grok Bot workflows, a Telegram Deal Check bridge, Feiyang group-bot rule design, and the 觀照星圖 divination app.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,14 +13,15 @@
       <p class="kicker">chyiop888-star · Grok Bot builder</p>
       <h1>Builder Portfolio — multi-agent Grok Bot workflows</h1>
       <div class="lede">
-        <p>Design notes and working architecture for automations built with Grok Bot teams: a Telegram deal-checking bot, group-manager keyword rules, and a four-role research workflow for a Yangon food shop.</p>
-        <p class="zh">用 Grok Bot 團隊做自動化嘅設計同架構說明：Telegram 優惠核實機械人、群組關鍵詞規則，以及仰光食品店四角色研究流程。</p>
+        <p>Design notes and working architecture for automations built with Grok Bot teams: a Telegram deal-checking bot, group-manager keyword rules, a four-role research workflow for a Yangon food shop, and a WebView divination app.</p>
+        <p class="zh">用 Grok Bot 團隊做自動化嘅設計同架構說明：Telegram 優惠核實機械人、群組關鍵詞規則、仰光食品店四角色研究流程，以及一個 WebView 命理應用。</p>
       </div>
       <nav class="toc" aria-label="Sections">
         <a href="#about">About / 簡介</a>
         <a href="#deal-check">Deal Check</a>
         <a href="#feiyang">Feiyang rules</a>
         <a href="#workflow">AI group workflow</a>
+        <a href="#guanzhao">觀照星圖</a>
         <a href="docs/ai-group-workflow/">Workflow docs</a>
         <a href="docs/telegram-bots/">Telegram docs</a>
       </nav>
@@ -187,6 +188,27 @@
         <a href="docs/ai-group-workflow/roles.md">Roles</a>
         ·
         <a href="docs/ai-group-workflow/perplexity-sop.md">Perplexity SOP</a>
+      </p>
+    </section>
+
+
+    <section id="guanzhao">
+      <h2>Project 4 — 觀照星圖 / Guanzhao Star Atlas</h2>
+      <p class="zh-title">項目四：觀照星圖</p>
+      <div class="pair">
+        <p>A Chinese divination app, version 0.5.0, built as a WebView wrapper around a local web front end (Android package <code>cc.loc.andy7753191.guanzhao</code>). Chart calculation and card draws run in the browser with a bundled Pyodide Python engine. They do not call a remote chart server. No chart-engine key is embedded in the front end.</p>
+        <p class="zh">中文命理應用，版本 0.5.0，以 WebView 包裝本機網頁介面（Android 套件 <code>cc.loc.andy7753191.guanzhao</code>）。排盤同抽牌喺瀏覽器入面用隨附嘅 Pyodide Python 引擎計算，唔會呼叫遠端排盤伺服器。前端沒有內建排盤金鑰。</p>
+      </div>
+      <div class="pair">
+        <p>The in-app menu lists seven methods: 易經 / I Ching; 風水 / Feng Shui; 八字 / Four Pillars; 紫微斗數 / Purple Star; 奇門遁甲 / Qi Men Dun Jia; 月老姻緣 / Relationships; and 塔羅 / Tarot (six spreads). The interface also has Traditional Chinese and English, day and night themes, a character art collection, source documents, and optional model commentary if you supply your own endpoint and key. This public demo has no backend, so account sign-in and checkout are not provided there.</p>
+        <p class="zh">程式選單列出七種術數：易經、風水、八字、紫微斗數、奇門遁甲、月老姻緣、塔羅（六種牌陣）。介面有繁體中文同英文、晝夜主題、角色設定圖鑑、參考文件，以及可選嘅模型解讀（需自行填寫網址同金鑰）。公開示範站沒有後端，因此唔提供帳戶登入同付款。</p>
+      </div>
+      <p>
+        <a href="https://chyiop888-star.github.io/guanzhao/">Live web demo →</a>
+        ·
+        <a href="https://github.com/chyiop888-star/guanzhao">Repository</a>
+        ·
+        <a href="https://github.com/chyiop888-star/guanzhao/releases/tag/v0.5.0">APK release v0.5.0</a>
       </p>
     </section>
 
